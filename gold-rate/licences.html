@@ -11,12 +11,13 @@
     table { width: 100%; border-collapse: collapse; font-size: 14px; }
     th, td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
     th { color: var(--navy); }
+    .pieces th:nth-child(2), .pieces td:nth-child(2) { overflow-wrap: normal; }
   </style>
 </head>
 <body>
   <main>
     <h1>Gold Rate open-source licences</h1>
-    <p class="muted">Updated 20/12/2026</p>
+    <p class="muted">Updated 21/12/2026</p>
     <p>The <strong>Gold Rate</strong> app by Kelmora Labs is built with the open-source fonts, data and libraries below. Thank you to their authors. Each keeps its own licence; the full texts are at the end of this page.</p>
 
     <h2>Fonts: Anek Latin, Anek Devanagari, Anek Gujarati</h2>
@@ -784,6 +785,110 @@
         <tr><td>zustand 5.0.15</td><td>MIT</td><td>Copyright (c) 2019 Paul Henschel</td></tr>
       </tbody>
     </table>
+
+    <h3 id="outside-code">Outside code inside the libraries above</h3>
+    <p>Some libraries above carry pieces of other projects' code in their own files, and these go into the app with them. Each piece is in this table when its notice is not already given above for a library of its own. The licences' texts are under Licence texts below, except the BSD 2-Clause License's: for Juan Palacios's piece it is just below this table, and Blink's piece gives it in its holders' own words, below it too. Also below the table are the part of the Android Open Source Project's NOTICE file that goes with its pieces, and Apache Commons IO's NOTICE file. Some small pieces under the Apache License 2.0, from projects that have no NOTICE file, are named here instead: Google's web-vitals, Jake Archibald's idb-keyval, Square's OkHttp, Vercel's @vercel/functions, Paddle's paddle-js loader, Google's TalkBack and two of Google's Material icons; that licence's text is under Licence texts below. One piece names its authors but no licence: the Nesterovsky brothers', listed as react-native-svg's file credits them.</p>
+    <table class="pieces">
+      <thead><tr><th>Code</th><th>Licence</th><th>Copyright</th></tr></thead>
+      <tbody>
+        <tr><td>Node.js's code (parts of its util, path and url modules)<br><span class="muted">in @react-native/<wbr>js-polyfills 0.86.3 (console.js), @sentry/<wbr>core 10.37.0 (build/<wbr>esm/<wbr>utils/<wbr>path.js) and expo-file-system 57.0.7 (src/<wbr>pathUtilities/<wbr>path.ts and src/<wbr>pathUtilities/<wbr>url.ts)</span></td><td>MIT</td><td>Copyright Joyent, Inc. and other Node contributors.</td></tr>
+        <tr><td>Deno's Location class (the web's window.location)<br><span class="muted">in @expo/<wbr>metro-runtime 57.0.17 and 57.0.16 (src/<wbr>location/<wbr>Location.native.ts)</span></td><td>MIT</td><td>Copyright 2018-2023 the Deno authors. All rights reserved.</td></tr>
+        <tr><td>cookie 0.5.0's cookie parser, simplified<br><span class="muted">in @sentry/<wbr>core 10.37.0 (build/<wbr>esm/<wbr>utils/<wbr>cookie.js)</span></td><td>MIT</td><td>Copyright (c) 2012-2014 Roman Shtylman &lt;shtylman@gmail.com&gt;; Copyright (c) 2015 Douglas Christopher Wilson &lt;doug@somethingdoug.com&gt;</td></tr>
+        <tr><td>remix-utils' client IP address reader<br><span class="muted">in @sentry/<wbr>core 10.37.0 (build/<wbr>esm/<wbr>vendor/<wbr>getIpAddress.js)</span></td><td>MIT</td><td>Copyright (c) 2021 Sergio Xalambrí</td></tr>
+        <tr><td>Tabler Icons' screenshot icon<br><span class="muted">in @sentry/<wbr>react-native 7.11.0 (dist/<wbr>js/<wbr>feedback/<wbr>icons.js)</span></td><td>MIT</td><td>Copyright (c) 2020-2024 Paweł Kuna</td></tr>
+        <tr><td>buffer's UTF-8 encoder<br><span class="muted">in @sentry/<wbr>react-native 7.11.0 (dist/<wbr>js/<wbr>vendor/<wbr>buffer/<wbr>utf8ToBytes.js)</span></td><td>MIT</td><td>Copyright (c) Feross Aboukhadijeh, and other contributors.</td></tr>
+        <tr><td>BezierEasing (bezier-easing)<br><span class="muted">in react-native 0.86.3 (Libraries/<wbr>Animated/<wbr>bezier.js) and react-native-reanimated 4.5.1 (src/<wbr>Bezier.ts)</span></td><td>MIT</td><td>@copyright 2014-2015 Gaëtan Renaudeau.</td></tr>
+        <tr><td>web-streams-polyfill 4.1.0<br><span class="muted">in expo 57.0.31 and 57.0.27 (virtual/<wbr>streams.js)</span></td><td>MIT</td><td>Copyright 2024 Mattias Buelens, Diwank Singh Tomer and other contributors.</td></tr>
+        <tr><td>react-native-headless-task-worker's HeadlessJsTaskWorker (Android code)<br><span class="muted">in react-native-android-widget 0.22.1 (android/<wbr>src/<wbr>main/<wbr>java/<wbr>com/<wbr>reactnativeandroidwidget/<wbr>oss/<wbr>HeadlessJsTaskWorker.java)</span></td><td>MIT</td><td>Copyright (c) 2022 Jay Kim</td></tr>
+        <tr><td>Juan Palacios's ThreadSafeQueue (C++ code, built into Worklets' native file)<br><span class="muted">in react-native-worklets 0.10.1 (Common/<wbr>cpp/<wbr>worklets/<wbr>Tools/<wbr>ThreadSafeQueue.h)</span></td><td>BSD-2-Clause</td><td>Copyright (c) 2013 Juan Palacios juan.palacios.puyana@gmail.com</td></tr>
+        <tr><td>Blink's gradient code (Chromium's web engine), ported to Kotlin<br><span class="muted">in react-native 0.86.3 (ReactAndroid/<wbr>src/<wbr>main/<wbr>java/<wbr>com/<wbr>facebook/<wbr>react/<wbr>uimanager/<wbr>style/<wbr>ColorStop.kt and ReactAndroid/<wbr>src/<wbr>main/<wbr>java/<wbr>com/<wbr>facebook/<wbr>react/<wbr>uimanager/<wbr>style/<wbr>LinearGradient.kt)</span></td><td>BSD-2-Clause</td><td>Copyright (C) 2008 Apple Inc.  All rights reserved.; Copyright (C) 2015 Google Inc. All rights reserved.</td></tr>
+        <tr><td>TraceKit's stack trace parser<br><span class="muted">in @sentry/<wbr>browser 10.37.0 (build/<wbr>npm/<wbr>esm/<wbr>prod/<wbr>stack-parsers.js), stacktrace-parser 0.1.11 (dist/<wbr>stack-trace-parser.cjs.js) and react-native 0.86.3 (ReactCommon/<wbr>jserrorhandler/<wbr>StackTraceParser.cpp)</span></td><td>MIT</td><td>Copyright (c) 2013 Onur Can Cakmak onur.cakmak@gmail.com (Original code © 2009 Andrey Tarantsov &lt;andrey@tarantsov.com&gt;); Copyright (c) 2013 Onur Can Cakmak onur.cakmak@gmail.com and all TraceKit contributors.</td></tr>
+        <tr><td>node-stack-trace's stack trace parser<br><span class="muted">in @sentry/<wbr>core 10.37.0 (build/<wbr>esm/<wbr>utils/<wbr>node-stack-trace.js)</span></td><td>MIT</td><td>Copyright (c) 2011 Felix Geisendörfer (felix@debuggable.com)</td></tr>
+        <tr><td>Diego Perini's URL pattern<br><span class="muted">in react-native 0.86.3 (Libraries/<wbr>Blob/<wbr>URL.js)</span></td><td>MIT</td><td>Copyright (c) 2010-2018 Diego Perini (http://www.iport.it)</td></tr>
+        <tr><td>react-native-windows (Microsoft)<br><span class="muted">in react-native 0.86.3 (ReactCommon/<wbr>react/<wbr>renderer/<wbr>animated/<wbr>)</span></td><td>MIT</td><td>Copyright (c) Microsoft Corporation and contributors. All rights reserved.; Portions derived from React Native: Copyright (c) 2015-present, Facebook, Inc.</td></tr>
+        <tr><td>The Android Open Source Project's code<br><span class="muted">in react-native 0.86.3 (ReactAndroid/<wbr>src/<wbr>main/<wbr>java/<wbr>com/<wbr>facebook/<wbr>react/<wbr>views/<wbr>text/<wbr>internal/<wbr>span/<wbr>TextInlineViewPlaceholderSpan.kt, ReactAndroid/<wbr>src/<wbr>main/<wbr>jni/<wbr>react/<wbr>fabric/<wbr>FocusOrderingHelper.cpp, ReactAndroid/<wbr>src/<wbr>main/<wbr>java/<wbr>com/<wbr>facebook/<wbr>react/<wbr>modules/<wbr>dialog/<wbr>DialogTitle.kt and ReactAndroid/<wbr>src/<wbr>main/<wbr>jni/<wbr>first-party/<wbr>yogajni/<wbr>jni/<wbr>ScopedLocalRef.h), react-native-gesture-handler 2.32.0 (android/<wbr>src/<wbr>main/<wbr>java/<wbr>com/<wbr>swmansion/<wbr>gesturehandler/<wbr>core/<wbr>ScaleGestureDetector.java) and react-native-webview 13.16.1 (android/<wbr>src/<wbr>main/<wbr>java/<wbr>com/<wbr>reactnativecommunity/<wbr>webview/<wbr>URLUtil.java)</span></td><td>Apache-2.0</td><td>Copyright (C) 2010 The Android Open Source Project; Copyright (C) 2006 The Android Open Source Project; Copyright (C) 2007 The Android Open Source Project; Copyright (C) 2008 Google Inc.</td></tr>
+        <tr><td>Apache Commons IO's file deleting code (its FileUtils), in Kotlin<br><span class="muted">in expo-file-system 57.0.7 (android/<wbr>src/<wbr>main/<wbr>java/<wbr>expo/<wbr>modules/<wbr>filesystem/<wbr>legacy/<wbr>FileSystemLegacyModule.kt)</span></td><td>Apache-2.0</td><td>Copyright 2001-2008 The Apache Software Foundation</td></tr>
+        <tr><td>React Navigation<br><span class="muted">in expo-router 57.0.29 and 57.0.25 (build/<wbr>fork/<wbr>, build/<wbr>react-navigation/<wbr>, assets/<wbr>react-navigation/<wbr>elements/<wbr>, build/<wbr>useFocusEffect.js, build/<wbr>link/<wbr>BaseExpoRouterLink.js and build/<wbr>link/<wbr>useLinkHooks.js)</span></td><td>MIT</td><td>Copyright (c) 2017 React Navigation Contributors</td></tr>
+        <tr><td>Wolt's BlurHash<br><span class="muted">in expo-image 57.0.5 (android/<wbr>src/<wbr>main/<wbr>java/<wbr>expo/<wbr>modules/<wbr>image/<wbr>blurhash/<wbr>BlurhashDecoder.kt and android/<wbr>src/<wbr>main/<wbr>java/<wbr>expo/<wbr>modules/<wbr>image/<wbr>blurhash/<wbr>BlurhashEncoder.kt)</span></td><td>MIT</td><td>Copyright (c) 2018 Wolt Enterprises</td></tr>
+        <tr><td>Evan Wallace's ThumbHash<br><span class="muted">in expo-image 57.0.5 (android/<wbr>src/<wbr>main/<wbr>java/<wbr>expo/<wbr>modules/<wbr>image/<wbr>thumbhash/<wbr>ThumbhashDecoder.kt and android/<wbr>src/<wbr>main/<wbr>java/<wbr>expo/<wbr>modules/<wbr>image/<wbr>thumbhash/<wbr>ThumbhashEncoder.kt)</span></td><td>MIT</td><td>Copyright (c) 2023 Evan Wallace</td></tr>
+        <tr><td>react-native-device-info<br><span class="muted">in expo-modules-core 57.0.24 and 57.0.21 (android/<wbr>src/<wbr>main/<wbr>java/<wbr>expo/<wbr>modules/<wbr>core/<wbr>utilities/<wbr>EmulatorUtilities.kt)</span></td><td>MIT</td><td>Copyright (c) 2015 Rebecca Hughes</td></tr>
+        <tr><td>uuid's bytesToUuid<br><span class="muted">in expo-modules-core 57.0.24 and 57.0.21 (src/<wbr>uuid/<wbr>lib/<wbr>bytesToUuid.ts)</span></td><td>MIT</td><td>Copyright (c) 2010-2016 Robert Kieffer and other contributors</td></tr>
+        <tr><td>James Ide's backoff<br><span class="muted">in expo-notifications 57.0.24 and 57.0.22 (build/<wbr>utils/<wbr>backoff.js)</span></td><td>MIT</td><td>Copyright (c) 2019 James Ide</td></tr>
+        <tr><td>culori<br><span class="muted">in react-native-reanimated 4.5.1 (src/<wbr>culori/<wbr>)</span></td><td>MIT</td><td>Copyright (c) 2018 Dan Burzo</td></tr>
+        <tr><td>react-native-redash<br><span class="muted">in react-native-reanimated 4.5.1 (src/<wbr>Colors.ts)</span></td><td>MIT</td><td>Copyright (c) 2020 William Candillon</td></tr>
+        <tr><td>react-native-bottom-tabs<br><span class="muted">in react-native-screens 4.26.2 (android/<wbr>src/<wbr>main/<wbr>java/<wbr>com/<wbr>swmansion/<wbr>rnscreens/<wbr>gamma/<wbr>helpers/<wbr>ImageLoader.kt)</span></td><td>MIT</td><td>Copyright (c) 2024 Callstack</td></tr>
+        <tr><td>svg-parser<br><span class="muted">in react-native-svg 15.15.4 (src/<wbr>xml.tsx)</span></td><td>MIT</td><td>Copyright (c) 2016 Rich Harris</td></tr>
+        <tr><td>EaselJS's Matrix2D<br><span class="muted">in react-native-svg 15.15.4 (src/<wbr>lib/<wbr>Matrix2D.ts)</span></td><td>MIT</td><td>Copyright (c) 2014 gskinner.com, inc.</td></tr>
+        <tr><td>The Nesterovsky brothers' visual-to-logical text converter (Android code)<br><span class="muted">in react-native-svg 15.15.4 (android/<wbr>src/<wbr>main/<wbr>java/<wbr>com/<wbr>horcrux/<wbr>svg/<wbr>TSpanView.java)</span></td><td>none named</td><td>Nesterovsky bros</td></tr>
+        <tr><td>LibSass's colour mix (its mix function)<br><span class="muted">in color 4.2.3 (index.js)</span></td><td>MIT</td><td>Copyright (C) 2012 by Hampton Catlin</td></tr>
+        <tr><td>Supabase's Sentry integration<br><span class="muted">in @sentry/<wbr>core 10.37.0 (build/<wbr>esm/<wbr>integrations/<wbr>supabase.js)</span></td><td>MIT</td><td>Copyright (c) 2024 Supabase</td></tr>
+        <tr><td>React Router<br><span class="muted">in @sentry/<wbr>react 10.37.0 (build/<wbr>esm/<wbr>reactrouter.js and build/<wbr>esm/<wbr>reactrouter-compat-utils/<wbr>utils.js)</span></td><td>MIT</td><td>Copyright (c) React Training LLC 2015-2019; Copyright (c) Remix Software Inc. 2020-2021; Copyright (c) Shopify Inc. 2022-2023; Copyright (c) React Training 2015-2019; Copyright (c) Remix Software 2020-2022</td></tr>
+        <tr><td>Preact<br><span class="muted">in @sentry-internal/<wbr>feedback 10.37.0 (build/<wbr>npm/<wbr>esm/<wbr>index.js)</span></td><td>MIT</td><td>Copyright (c) 2015-present Jason Miller</td></tr>
+        <tr><td>rrweb<br><span class="muted">in @sentry-internal/<wbr>replay 10.37.0 (build/<wbr>npm/<wbr>esm/<wbr>index.js) and @sentry-internal/<wbr>replay-canvas 10.37.0 (build/<wbr>npm/<wbr>esm/<wbr>index.js)</span></td><td>MIT</td><td>Copyright (c) 2018 Contributors (https://github.com/rrweb-io/rrweb/graphs/contributors) and SmartX Inc.; Copyright (c) 2023 Functional Software, Inc. dba Sentry</td></tr>
+        <tr><td>fflate<br><span class="muted">in @sentry-internal/<wbr>replay 10.37.0 (build/<wbr>npm/<wbr>esm/<wbr>index.js)</span></td><td>MIT</td><td>Copyright (c) 2023 Arjun Barrett</td></tr>
+        <tr><td>Svelte<br><span class="muted">in @revenuecat/<wbr>purchases-js-hybrid-mappings 19.3.1 (dist/<wbr>index.umd.js)</span></td><td>MIT</td><td>Copyright (c) 2016-2025 [Svelte Contributors](https://github.com/sveltejs/svelte/graphs/contributors)</td></tr>
+        <tr><td>clsx<br><span class="muted">in @revenuecat/<wbr>purchases-js-hybrid-mappings 19.3.1 (dist/<wbr>index.umd.js)</span></td><td>MIT</td><td>Copyright (c) Luke Edwards &lt;luke.edwards05@gmail.com&gt; (lukeed.com)</td></tr>
+        <tr><td>@revenuecat/purchases-ui-js 4.11.1<br><span class="muted">in @revenuecat/<wbr>purchases-js-hybrid-mappings 19.3.1 (dist/<wbr>index.umd.js)</span></td><td>MIT</td><td>Copyright (c) 2024 RevenueCat</td></tr>
+        <tr><td>qrcode<br><span class="muted">in @revenuecat/<wbr>purchases-js-hybrid-mappings 19.3.1 (dist/<wbr>index.umd.js)</span></td><td>MIT</td><td>Copyright (c) 2012 Ryan Day</td></tr>
+        <tr><td>dijkstrajs<br><span class="muted">in @revenuecat/<wbr>purchases-js-hybrid-mappings 19.3.1 (dist/<wbr>index.umd.js)</span></td><td>MIT</td><td>Copyright (C) 2008 Wyatt Baldwin &lt;self@wyattbaldwin.com&gt;</td></tr>
+        <tr><td>Stripe.js loader (@stripe/stripe-js)<br><span class="muted">in @revenuecat/<wbr>purchases-js-hybrid-mappings 19.3.1 (dist/<wbr>index.umd.js)</span></td><td>MIT</td><td>Copyright (c) 2017 Stripe</td></tr>
+        <tr><td>http-status-codes<br><span class="muted">in @revenuecat/<wbr>purchases-js-hybrid-mappings 19.3.1 (dist/<wbr>index.umd.js)</span></td><td>MIT</td><td>© Bryce Neal</td></tr>
+        <tr><td>Mock Service Worker (msw)<br><span class="muted">in @revenuecat/<wbr>purchases-js-hybrid-mappings 19.3.1 (dist/<wbr>index.umd.js)</span></td><td>MIT</td><td>Copyright (c) 2018–present Artem Zakharchenko</td></tr>
+        <tr><td>outvariant<br><span class="muted">in @revenuecat/<wbr>purchases-js-hybrid-mappings 19.3.1 (dist/<wbr>index.umd.js)</span></td><td>MIT</td><td>Copyright (c) 2021–present Artem Zakharchenko</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Juan Palacios's ThreadSafeQueue: his notice says it is subject to the BSD 2-Clause License, and points to that licence at opensource.org. Its text, as the SPDX licence list gives it, with his line:</strong></p>
+    <pre class="licence">Copyright (c) 2013 Juan Palacios juan.palacios.puyana@gmail.com
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>Blink's gradient code: the notice at the top of its file, which gives the BSD 2-Clause License's terms in its holders' own words:</strong></p>
+    <pre class="licence">Copyright (C) 2008 Apple Inc.  All rights reserved.
+Copyright (C) 2015 Google Inc. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY APPLE COMPUTER, INC. ``AS IS'' AND ANY
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL APPLE COMPUTER, INC. OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>The Android Open Source Project's code: the part of its NOTICE file (frameworks/base) for the Android code, which the Apache License asks to pass on with it:</strong></p>
+    <pre class="licence">   =========================================================================
+   ==  NOTICE file corresponding to the section 4 d of                    ==
+   ==  the Apache License, Version 2.0,                                   ==
+   ==  in this case for the Android-specific code.                        ==
+   =========================================================================
+
+Android Code
+Copyright 2005-2008 The Android Open Source Project
+
+This product includes software developed as part of
+The Android Open Source Project (http://source.android.com).</pre>
+    <p><strong>Apache Commons IO's code: its NOTICE file, which the Apache License asks to pass on with it:</strong></p>
+    <pre class="licence">Apache Commons IO
+Copyright 2001-2008 The Apache Software Foundation
+
+This product includes software developed by
+The Apache Software Foundation (http://www.apache.org/).</pre>
 
     <h2 id="android-parts">Android parts inside the app (version 1.3.0)</h2>
     <p>The libraries above also bring Android libraries from Maven repositories and C and C++ code compiled into the app. They were read on 20/12/2026 from version 1.3.0's own store file (its list of the Android libraries built into it, and the code inside its native files) and from those libraries' own files in their Maven repositories (the licence and notice files inside them). Version 1.2.1's store file is no longer kept; it was built on the same React Native 0.86.3 and Expo SDK 57, and also held the ad code named above. The open-source licences' texts are under Licence texts below; the texts these parts need in their holders' own words, the BSD ones among them, are <a href="#android-texts">at the end of that section</a>.</p>
@@ -1566,7 +1671,95 @@ PERFORMANCE OF THIS SOFTWARE.</pre>
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.</pre>
-    <h3>BSD-2-Clause</h3>
+    <h3>BSD-2-Clause and BSD-3-Clause (the Libraries list), each in its holder's own words</h3>
+    <p>Each library in the Libraries list under BSD-2-Clause or BSD-3-Clause has its own licence file here, at the version listed. node-forge may be used under BSD-3-Clause or GPL-2.0; below is the BSD part of its licence. protobufjs has a second licence file, for the Google files in its google folder. @sentry/babel-plugin-component-annotate is listed as MIT, as its package says, but its licence file gives the BSD-3-Clause terms below, so they are here too.</p>
+    <p><strong>@protobufjs/aspromise 1.1.2, @protobufjs/base64 1.1.2, @protobufjs/codegen 2.0.5, @protobufjs/eventemitter 1.1.1, @protobufjs/fetch 1.1.1, @protobufjs/float 1.0.2, @protobufjs/path 1.1.2, @protobufjs/pool 1.1.0 and @protobufjs/utf8 1.1.2</strong></p>
+    <pre class="licence">Copyright (c) 2016, Daniel Wirtz  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+* Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the distribution.
+* Neither the name of its author, nor the names of its contributors
+  may be used to endorse or promote products derived from this software
+  without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>@react-native/debugger-frontend 0.86.3 (its dist/third-party/LICENSE)</strong></p>
+    <pre class="licence">// Copyright (c) Meta Platforms, Inc. and affiliates.
+// Copyright 2014 The Chromium Authors. All rights reserved.
+//
+// Redistribution and use in source and binary forms, with or without
+// modification, are permitted provided that the following conditions are
+// met:
+//
+//    * Redistributions of source code must retain the above copyright
+// notice, this list of conditions and the following disclaimer.
+//    * Redistributions in binary form must reproduce the above
+// copyright notice, this list of conditions and the following disclaimer
+// in the documentation and/or other materials provided with the
+// distribution.
+//    * Neither the name of Google Inc., Meta Platforms, Inc., nor the
+// names of its contributors may be used to endorse or promote products
+// derived from this software without specific prior written permission.
+//
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+// "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+// LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+// A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+// OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+// SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+// LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+// DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+// THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+// (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+// OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>@sentry/babel-plugin-component-annotate 4.8.0 (listed as MIT; its LICENSE, headed «MIT License», gives these BSD-3-Clause terms)</strong></p>
+    <pre class="licence"># MIT License
+
+Copyright (c) 2024, Sentry
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+- Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+- Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+- Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>css-select 5.2.2, css-what 6.2.2, domelementtype 2.3.0, domhandler 5.0.3, domutils 3.2.2, entities 4.5.0 and nth-check 2.1.1</strong></p>
     <pre class="licence">Copyright (c) Felix Böhm
 All rights reserved.
 
@@ -1578,8 +1771,90 @@ Redistributions in binary form must reproduce the above copyright notice, this l
 
 THIS IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS,
 EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
-    <h3>BSD-3-Clause</h3>
-    <pre class="licence">Copyright 2012-2015 Yahoo! Inc.
+    <p><strong>fontfaceobserver 2.3.0</strong></p>
+    <pre class="licence">Copyright (c) 2014 - Bram Stein
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>hoist-non-react-statics 3.3.2</strong></p>
+    <pre class="licence">Software License Agreement (BSD License)
+========================================
+
+Copyright (c) 2015, Yahoo! Inc. All rights reserved.
+----------------------------------------------------
+
+Redistribution and use of this software in source and binary forms, with or
+without modification, are permitted provided that the following conditions are
+met:
+
+  * Redistributions of source code must retain the above copyright notice, this
+    list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation
+    and/or other materials provided with the distribution.
+  * Neither the name of Yahoo! Inc. nor the names of YUI's contributors may be
+    used to endorse or promote products derived from this software without
+    specific prior written permission of Yahoo! Inc.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>makeerror 1.0.12 and tmpl 1.0.5</strong></p>
+    <pre class="licence">BSD License
+
+Copyright (c) 2014, Naitik Shah. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+ * Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+ * Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+ * Neither the name Naitik Shah nor the names of its contributors may be used to
+   endorse or promote products derived from this software without specific
+   prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>node-forge 1.4.0 and 1.4.4 (the BSD part of its LICENSE; it may also be used under GPL-2.0)</strong></p>
+    <pre class="licence">New BSD License (3-clause)
+Copyright (c) 2010, Digital Bazaar, Inc.
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -1589,7 +1864,125 @@ modification, are permitted provided that the following conditions are met:
     * Redistributions in binary form must reproduce the above copyright
       notice, this list of conditions and the following disclaimer in the
       documentation and/or other materials provided with the distribution.
-    * Neither the name of the Yahoo! Inc. nor the
+    * Neither the name of Digital Bazaar, Inc. nor the
+      names of its contributors may be used to endorse or promote products
+      derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL DIGITAL BAZAAR BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>protobufjs 7.6.6</strong></p>
+    <pre class="licence">This license applies to all parts of protobuf.js except those files
+either explicitly including or referencing a different license or
+located in a directory containing a different LICENSE file.
+
+---
+
+Copyright (c) 2016, Daniel Wirtz  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+* Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in the
+  documentation and/or other materials provided with the distribution.
+* Neither the name of its author, nor the names of its contributors
+  may be used to endorse or promote products derived from this software
+  without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+---
+
+Code generated by the command line utilities is owned by the owner
+of the input file used when generating it. This code is not
+standalone and requires a support library to be linked with it. This
+support library is itself covered by the above license.</pre>
+    <p><strong>protobufjs 7.6.6: its google/LICENSE, for the Google files in its google folder</strong></p>
+    <pre class="licence">Copyright 2014, Google Inc.  All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>regjsparser 0.13.3 (its LICENSE.BSD)</strong></p>
+    <pre class="licence">Copyright (c) Julian Viereck and Contributors, All Rights Reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+  * Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+  * Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL &lt;COPYRIGHT HOLDER&gt; BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>rtl-detect 1.1.2</strong></p>
+    <pre class="licence">Copyright 2015 Yahoo Inc.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+
+    * Redistributions in binary form must reproduce the above copyright
+      notice, this list of conditions and the following disclaimer in the
+      documentation and/or other materials provided with the distribution.
+
+    * Neither the name of the Yahoo Inc. nor the
       names of its contributors may be used to endorse or promote products
       derived from this software without specific prior written permission.
 
@@ -1603,6 +1996,75 @@ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
 ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>source-map 0.5.7, source-map 0.6.1 and source-map-js 1.2.2</strong></p>
+    <pre class="licence">Copyright (c) 2009-2011, Mozilla Foundation and contributors
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the names of the Mozilla Foundation nor the names of project
+  contributors may be used to endorse or promote products derived from this
+  software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
+    <p><strong>terser 5.51.2</strong></p>
+    <pre class="licence">Copyright 2012-2018 (c) Mihai Bazon &lt;mihai.bazon@gmail.com&gt;
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+
+    * Redistributions of source code must retain the above
+      copyright notice, this list of conditions and the following
+      disclaimer.
+
+    * Redistributions in binary form must reproduce the above
+      copyright notice, this list of conditions and the following
+      disclaimer in the documentation and/or other materials
+      provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER “AS IS” AND ANY
+EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY,
+OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR
+TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF
+THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGE.</pre>
+    <p><strong>webidl-conversions 3.0.1</strong></p>
+    <pre class="licence"># The BSD 2-Clause License
+
+Copyright (c) 2014, Domenic Denicola
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre>
     <h3>BlueOak-1.0.0</h3>
     <pre class="licence">All packages under `src/` are licensed according to the terms in
 their respective `LICENSE` or `LICENSE.md` files.
